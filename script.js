@@ -146,7 +146,7 @@ function pick(k){
 
 function nxt(){
  if(!S||!S.done)return;
- if(S.i===S.q.length-1){S.fin=true;persist();S.dur=S.resumed?null:Math.round((Date.now()-S.t0)/1000);go("hasil")}else{S.i++;S.done=false;draw()}
+ if(S.i===S.q.length-1){S.fin=true;persist();S.dur=S.resumed?null:Math.round((Date.now()-S.t0)/1000);go("hasil")}else{S.i++;S.done=false;draw();$("#qq").scrollIntoView({block:"start"})}
 }
 
 function res(){
